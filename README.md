@@ -18,18 +18,23 @@ Mẫu khởi tạo cho ứng dụng Java ME (J2ME). Mục đích: cung cấp c�
 1.  Mở terminal chạy lần lượt các lệnh này:
 
     ```bash
-    cd ~ && git clone https://github.com/0xFenix/j2me-starter.git
+    cd ~
+    ```
+    ```bash
+    git clone https://github.com/0xFenix/j2me-starter.git
+    ```
+    ```bash
+    cd j2me-starter
     ```
 
     ```bash
-    cd j2metest && npm install
+    npm install
     ```
-
     ```bash
     npm link
     ```
 
-2.  Tạo project bất kỳ, chạy lệnh sau:
+2.  Để tạo project bất kỳ, chạy lệnh sau:
     ```bash
     create-j2me-project
     ```
